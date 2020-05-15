@@ -1,8 +1,11 @@
 Welcome to the from_d wiki!
 ### Step 1: Compile Python
 `tar -zxvf Python-2.7.9.tgz`
+
 `cd Python-2.7.9`
+
 `./configue --prefix=/home/hangeyang/tmp/python2.7.9`
+
 `make && make install`
 
 ### Step 2: Install specified packages
