@@ -22,6 +22,7 @@
 
 ### Step 5: Client mode
 (1) conf/spark-defaults.conf
+
 `spark.yarn.dist.archives hdfs://xxx/xx/x/env/python2.7.9.tgz#python2.7.9`
 
 (2) conf/spark-env.sh **or** use spark-submit --conf
@@ -33,6 +34,7 @@
 
 ### Step 6: Cluster mode
 conf/spark-defaults.conf
+
 `spark.yarn.dist.archives hdfs://xxx/xx/x/env/python2.7.9.tgz#python`
 
 `spark.yarn.appMasterEnv.PYSPARK_PYTHON=./python2.7.9/bin/python`
