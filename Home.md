@@ -5,7 +5,7 @@
 
 `cd Python-2.7.9`
 
-`./configue --prefix=/home/hangeyang/tmp/python2.7.9`
+`./configue --prefix=/home/hangeyang/tmp/python2.7.9 --enable-unicode=ucs4 --with-libs=/usr/lib64/`
 
 `make && make install`
 
